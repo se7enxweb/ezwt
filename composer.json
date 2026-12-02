@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezwt",
     "description": "Exponential Legacy website toolbar extension. Great for editing small to medium sized website content by untrained end users.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -17,13 +17,14 @@
     ],
     "minimum-stability": "dev",
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6",
         "se7enxweb/expui": "^1.0.0.1"
     },
     "replace": {
         "se7enxweb/ezwt-ls-extension": "self.version"
     },
     "extra": {
+        "exponential-extension-name": "ezwt",
         "ezpublish-legacy-extension-name": "ezwt"
     }
 }
