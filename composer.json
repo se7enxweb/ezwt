@@ -24,6 +24,7 @@
         "se7enxweb/ezwt-ls-extension": "self.version"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/expwt" },
         "exponential-extension-name": "ezwt",
         "ezpublish-legacy-extension-name": "ezwt"
     }

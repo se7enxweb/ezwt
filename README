@@ -26,3 +26,5 @@ In content/view/versionview.tpl or its override file, include:
 {include uri='design:parts/website_toolbar_versionview.tpl'}
 
 Finally, clear all the caches (under the Cache window on the right of the Administration Interface) and you should now be able to use the Website Toolbar in your existing eZ Publish project. Of course, you will need to configure it a bit more (see extension/ezwt/settings/websitetoolbar.ini.append.php).
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by se7enxweb/expwt).
